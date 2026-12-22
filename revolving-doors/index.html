@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revolving Doors: an AI goal app</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f1830;--card:#17223f;--ink:#f6efe4;--mute:#b9c0d6;--gold:#ffc94a;--coral:#ff7a5c;--line:#2a3658}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:17px/1.6 Rubik,system-ui,sans-serif;background:radial-gradient(1100px 600px at 80% -10%,#3a2a6a55,transparent),radial-gradient(900px 500px at 0% 30%,#ff7a5c1c,transparent),var(--bg)}
+main{max-width:1080px;margin:0 auto;padding:56px 24px 80px}
+h1,h2{font-family:Fraunces,Georgia,serif;letter-spacing:-.01em;line-height:1.15;margin:0}
+h1{font-size:clamp(40px,6vw,68px)}
+h2{font-size:clamp(26px,3.2vw,34px);margin-bottom:18px}
+.kicker{color:var(--gold);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:13px;margin-bottom:14px}
+.lede{font-size:clamp(19px,2.1vw,22px);color:var(--ink);max-width:640px;margin:20px 0 0}
+.he{color:var(--mute);font-size:16px;margin-top:8px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.pill{border:1px solid var(--line);background:#ffffff08;border-radius:99px;padding:6px 14px;font-size:14px;color:var(--mute)}
+.pill b{color:var(--ink);font-weight:600}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero img{width:100%;border-radius:22px;box-shadow:0 30px 80px #0008}
+section{margin-top:88px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+figure{margin:0}
+figure img{width:100%;display:block;border-radius:16px;background:#0b1226}
+figcaption{color:var(--mute);font-size:14px;margin-top:8px;text-align:center}
+.arrow{display:none}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 28px}
+.card h3{margin:0 0 8px;font-size:18px;color:var(--gold);font-weight:600}
+.card p{margin:0;color:var(--mute)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+ul.clean{margin:0;padding:0;list-style:none}
+ul.clean li{padding:12px 0;border-bottom:1px solid var(--line);color:var(--mute)}
+ul.clean li b{color:var(--ink);font-weight:600}
+.flow{display:flex;gap:10px;flex-wrap:wrap;align-items:center;color:var(--mute);font-size:15px}
+.flow span.s{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;color:var(--ink)}
+.demo{display:grid;grid-template-columns:400px 1fr;gap:40px;align-items:start}
+.phone{width:400px;height:820px;border-radius:44px;padding:12px;background:#05080f;box-shadow:0 30px 80px #000a,inset 0 0 0 2px #2a3658}
+.phone iframe{width:100%;height:100%;border:0;border-radius:34px;background:var(--bg)}
+.note{border-left:3px solid var(--coral);padding:4px 0 4px 16px;color:var(--mute)}
+a{color:var(--gold)}
+footer{margin-top:90px;padding-top:24px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media (max-width:860px){.hero,.two,.demo{grid-template-columns:1fr}.four{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr}.phone{width:100%;max-width:400px;height:760px;margin:0 auto}}
+@media (max-width:520px){main{padding:36px 18px 60px}.strip{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+
+<div class="hero">
+ <div>
+  <div class="kicker">Side project · working prototype</div>
+  <h1>Revolving Doors</h1>
+  <p class="lede">A goal app where you talk with an avatar of yourself about the life you want. An AI picks the illustrated world that fits your dream, and every small real-life step fills that world with light.</p>
+  <div class="pills">
+   <span class="pill"><b>My role:</b> concept, product, UX, AI direction</span>
+   <span class="pill"><b>Built with:</b> Claude Code · Claude API · Vite/JS</span>
+   <span class="pill"><b>Status:</b> in progress</span>
+  </div>
+ </div>
+ <img src="img/hall.jpg" alt="A character standing in a hallway with three open doors: a studio, a home and a stage">
+</div>
+
+<section>
+ <h2>One world, from dark to full</h2>
+ <div class="strip">
+  <figure><img src="img/studio-0.jpg" alt="An empty, dark studio" loading="lazy"><figcaption>Day 1: an empty, dark room</figcaption></figure>
+  <figure><img src="img/studio-1.jpg" alt="The studio with a desk, window and light" loading="lazy"><figcaption>After a few steps: light comes in</figcaption></figure>
+  <figure><img src="img/studio-2.jpg" alt="A full studio with a friend, posters and a screening" loading="lazy"><figcaption>Full: a life that looks lived in</figcaption></figure>
+ </div>
+</section>
+
+<section class="two">
+ <div>
+  <h2>The problem</h2>
+  <p style="color:var(--mute);margin:0">Most goal and habit apps run on streaks, points and guilt. Miss a day and the streak breaks, and people quietly leave. Big dreams like "become a screenwriter" or "find love" also feel too large to start.</p>
+ </div>
+ <div>
+  <h2>The idea</h2>
+  <p style="color:var(--mute);margin:0">Make progress something you <i>see</i>. You describe the life you want, the app opens a matching world behind a door, and each small step you take in real life adds a new object to it. Nothing is ever taken away.</p>
+ </div>
+</section>
+
+<section>
+ <h2>How it works</h2>
+ <div class="flow">
+  <span class="s">Design a character that looks like you</span>→
+  <span class="s">Talk about the life you want</span>→
+  <span class="s">AI picks the world and the first small step</span>→
+  <span class="s">Do it, tap "I did it"</span>→
+  <span class="s">A new object appears</span>
+ </div>
+</section>
+
+<section>
+ <h2>Product decisions I made</h2>
+ <div class="grid3">
+  <div class="card"><h3>The AI chooses the world</h3><p>Users never pick from a menu. They talk about their dream, and the AI decides it's a studio, a home or a stage. A small "this doesn't fit me" link is there only before the first step.</p></div>
+  <div class="card"><h3>One step a day, no punishment</h3><p>No streaks, points or shop. After one step the app says "that's it for today". Extra things done that day are noted, without a reward.</p></div>
+  <div class="card"><h3>"Too big for me today"</h3><p>One tap makes the step smaller instead of skipping it, so a hard day still counts.</p></div>
+  <div class="card"><h3>Whole objects, not progress bars</h3><p>Two of every three steps bring a small whole object, and every third a big one with three looks you can switch between.</p></div>
+  <div class="card"><h3>Care around sensitive goals</h3><p>In the home, a cradle is one of the looks, but it never appears on its own and the AI never picks it. Someone going through fertility treatment or loss decides for herself.</p></div>
+  <div class="card"><h3>Several dreams, one at a time</h3><p>"Screenwriter, and also a relationship" becomes a choice of where to start. Other dreams wait behind their own doors, up to three.</p></div>
+ </div>
+</section>
+
+<section>
+ <h2>One stage, four dreams</h2>
+ <p style="color:var(--mute);margin:-6px 0 22px;max-width:720px">My first stage looked the same for every performer. Testing it showed acting, music, dance and talks needed places of their own, so the AI now picks the version from the conversation.</p>
+ <div class="four">
+  <figure><img src="img/stage-act.jpg" alt="A red velvet theatre" loading="lazy"><figcaption>Acting: a theatre</figcaption></figure>
+  <figure><img src="img/stage-music.jpg" alt="A neon concert stage with a standing crowd" loading="lazy"><figcaption>Music: a live gig</figcaption></figure>
+  <figure><img src="img/stage-dance.jpg" alt="A pink and white dance hall" loading="lazy"><figcaption>Dance: a dance hall</figcaption></figure>
+  <figure><img src="img/stage-talk.jpg" alt="A brick-walled comedy club" loading="lazy"><figcaption>Talks and stand-up: a club</figcaption></figure>
+ </div>
+</section>
+
+<section class="two">
+ <div>
+  <h2>How I built it</h2>
+  <ul class="clean">
+   <li><b>Design loop with Claude.</b> I sketched each world in words, reviewed rendered versions on a phone-sized preview, and pushed changes until they felt right (warmer home, a balcony, distinct stages).</li>
+   <li><b>Build with Claude Code.</b> I wrote staged build briefs and reviewed every plan before approving it: a Vite/JS app with a rules engine, saved progress, a language file for a future English version, and 109 automated tests.</li>
+   <li><b>Claude API for the conversation.</b> A small server keeps the API key off the browser. I wrote the instructions for choosing a world, its version and the steps.</li>
+   <li><b>Old data kept safe.</b> When the design changed, I had saved progress mapped to the new drawings so nothing a user earned is lost.</li>
+  </ul>
+ </div>
+ <figure><img src="img/home.jpg" alt="A warm living room with a sofa, a cat and a balcony" loading="lazy"><figcaption>The home: a warm living room that opens to a balcony</figcaption></figure>
+</section>
+
+<section>
+ <h2>Try the design preview</h2>
+ <div class="demo">
+  <div class="phone"><iframe src="demo.html" title="Revolving Doors design preview"></iframe></div>
+  <div>
+   <p class="note">This is the clickable design preview, not the full app. The app is built in Hebrew first, translated here for this preview. The conversation and steps are fixed samples. In the real app they come from Claude, and only one step is allowed per day.</p>
+   <ul class="clean">
+    <li><b>Make a character</b> on the first screen, then continue to the conversation and the doors.</li>
+    <li><b>Tap the main button</b> to take a step and watch a new object arrive.</li>
+    <li><b>Tap any object</b> to switch between its three looks.</li>
+    <li><b>Shortcuts at the bottom</b> jump to any world, empty or full, and to each of the four stages.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+
+
+<footer>Illustrations and code were generated with AI under my direction. The concept, product decisions, UX and AI design are mine.</footer>
+</main>
+</body>
+</html>
